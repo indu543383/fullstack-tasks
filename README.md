@@ -43,3 +43,6 @@ fullstack-tasks/
 └─ client/         # React + Vite frontend
    └─ src/         # Components & API
 ```
+# Author
+
+Indraja K H
